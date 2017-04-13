@@ -71,7 +71,7 @@ let i1 = new Input<number>()
 let i2 = new Input<number>();
 let addM = new AdditionMethod();
 let calc = new Calculation({ a: i1, b: i2 }, addM);
-calc.result.subscribe((res)=>console.debug(res));
+calc.result.subscribe((res)=>console.log(res));
 
 i1.next(1);
 i2.next(2);
