@@ -77,5 +77,5 @@ i1.next(1);
 i2.next(2);
 // prints '3'
 i1.next(3);
-// prints '4'
+// prints '5'
 ```
